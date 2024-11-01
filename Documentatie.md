@@ -1,4 +1,4 @@
-## Product Vision:
+## Product Vision
 
 &emsp; &emsp; &emsp; Proiectul este un joc 2D, un top-down shooter conceput pentru un public larg, in special pentru cei pasionati de sfera gaming-ului.
 Aplicatia are 2 moduri de joc: zombie survival si player vs. player. Spre deosebire de alte jocuri, aplicatia noastra are suport pentru multiplayer, permitand conectarea mai multor jucatori la aceeasi runda, ducand la o experienta colaborativa si, respectiv, competitiva. Suport-ul de multiplayer este restrans la un LAN, dar prin intermediul aplicatiei Hamachi, care creeaza un VPN, experienta poate fi extinsa si la participanti din LAN-uri diferite.
@@ -6,7 +6,7 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 
 <br/><br/><br/><br/>
 
-## User Stories:
+## User Stories
 
 1. Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute de-a lungul timpului pentru a imi putea monitoriza evolutia din timpul jocului.
 2. Ca designer de nivel, vreau sa pot personaliza layout-ul nivelurilor intr-o maniera usoara ca sa pot concepe nivele si harti noi intr-un timp scurt.
