@@ -15,6 +15,7 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 4. Jocul trebuie sa ofere harti generate procedural, skin-uri pentru jucatori, arme și zombi.
 5. Jocul trebuie sa includa un tutorial pentru jucatorii noi pentru a invata mecanicile si controalele.
 6. Jocul trebuie sa ruleze cat mai rapid si eficient, prin urmare folosim C++ si OpenGL, iar pentru networking avem ENet Library.
+7. Pipeline CI/CD pentru livrarea produsului si pentru testarea acestuia.
 
 ### User Requirements
 
