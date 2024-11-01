@@ -6,6 +6,60 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 
 <br/> <br/>
 
+## Requirements
+### Developer Requirements
+
+1. Jocul trebuie sa suporte doua moduri: zombie survival si player vs. player.
+2. Jocul trebuie sa suporte functionalitatea multiplayer prin LAN si VPN folosind Hamachi.
+3. Jocul trebuie sa permita jucatorilor sa isi salveze scorurile si sa acceseze un istoric al scorurilor.
+4. Jocul trebuie sa ofere harti generate procedural, skin-uri pentru jucatori, arme și zombi.
+5. Jocul trebuie sa includa un tutorial pentru jucatorii noi pentru a invata mecanicile si controalele.
+6. Jocul trebuie sa ruleze cat mai rapid si eficient, prin urmare folosim C++ si OpenGL, iar pentru networking avem ENet Library.
+
+### User Requirements
+
+1. Jocul ar trebui sa se incarce in maxim 5 secunde.
+2. Jocul ar trebui sa suporte cel putin 6 jucatori intr-o singura sesiune multiplayer.
+3. Jocul ar trebui sa mentina o rata de cadre de cel putin 30 FPS.
+4. Jocul ar trebui sa fie compatibil cu sistemele de operare Windows.
+5. Jocul ar trebui sa aiba o interfata prietenoasa si usor de navigat.
+
+<br/> <br/>
+
+## Features
+
+### Multiplayer System:
+- **Input:** Suport Multiplayer
+- **Activation:** Meniu Joc
+- **Action:** Creare instanta locala de server
+- **Output:** Sesiune de Multiplayer
+
+### Player Combat System
+- **Input:** Jucatorul da comenzi in timpul jocului
+- **Activation:** Butoanele apasate de jucator
+- **Action:** Activarea actiunilor corespunzatoare in joc
+- **Output:** Rularea actiunii declansate
+
+### Shop System
+- **Input:** Lista produselor disponibile atunci cand jucatorul intentioneaza sa-si imbunatateasca arsenalul
+- **Activation:** Jucatorul intra in interfata magazinului
+- **Action:** Afisarea interfetei magazinului, impreuna cu o lista a produselor de vanzare si costurilor lor
+- **Output:** Adaugarea in inventar a lucrurilor achizitionate
+
+### Player Customization System
+- **Input:** Asset-uri folosite pentru a personaliza aspectul jucatorului
+- **Activation:** Utilizarea meniului de personalizare
+- **Action:** Afisarea tuturor skin-urilor disponibile
+- **Output:** Aplicarea skin-ului ales asupra jucatorului
+
+### Menu System
+- **Input:** Jucatorul intentioneaza sa faca tranzitii intre meniuri
+- **Activation:** Utilizarea interfetei dedicate
+- **Action:** Schimbarea meniului ce este afisat
+- **Output:** Aplicarea optiunilor alese de utilizator
+
+<br/> <br/>
+
 ## User Stories
 
 1. Ca jucator, vreau sa imi pot salva scorul pe care l-am obtinut si sa am acces la un istoric al scorurilor obtinute de-a lungul timpului pentru a imi putea monitoriza evolutia din timpul jocului.
@@ -26,6 +80,7 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 16. Ca jucator, vreau sa pot juca zombie survival atat in singleplayer, cat si in multiplayer, astfel incat sa pot avea o experienta interactiva impreuna cu alti jucatori.
 17. Ca jucator, vreau sa existe efecte de post-procesare, astfel incat acestea sa ofere o experienta cat mai imersiva.
 18. Ca jucator, vreau sa am o harta generata procedural, astfel incat sa am acces la continut nou de fiecare data, ceea ce va duce la o experienta diferita.
+
 
 
 
