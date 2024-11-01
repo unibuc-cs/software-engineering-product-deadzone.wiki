@@ -82,6 +82,10 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 17. Ca jucator, vreau sa existe efecte de post-procesare, astfel incat acestea sa ofere o experienta cat mai imersiva.
 18. Ca jucator, vreau sa am o harta generata procedural, astfel incat sa am acces la continut nou de fiecare data, ceea ce va duce la o experienta diferita.
 
+## Diagrams
+
+
+
 
 
 
