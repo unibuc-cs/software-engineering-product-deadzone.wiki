@@ -94,3 +94,7 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 ### <u>System Container Diagram</u>
 ![SystemContainerDiagram](https://github.com/user-attachments/assets/6a63742d-d1db-44de-aa32-b1d8395f81e5)
 
+<br/><br/>
+
+### <u>Class Diagram</u>
+![ClassDiagram](https://github.com/user-attachments/assets/75093286-4432-4211-b2c0-da8b1c5d8cec)
