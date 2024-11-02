@@ -85,10 +85,12 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 ## Diagrams
 
 <br/>
-### SystemContextDiagram
-![SystemContextDiagram](https://github.com/user-attachments/assets/8e818e95-1f75-4e8c-bf9b-9666e81dd502)
+
+### <u>System Context Diagram</u>
+![SystemContextDiagram](https://github.com/user-attachments/assets/678a8e03-79af-401e-a7c5-a93b7c086564)
 
 <br/><br/>
 
-### SystemContainerDiagram
+### <u>System Container Diagram</u>
 ![SystemContainerDiagram](https://github.com/user-attachments/assets/6a63742d-d1db-44de-aa32-b1d8395f81e5)
+
