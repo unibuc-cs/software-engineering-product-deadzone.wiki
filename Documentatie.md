@@ -87,14 +87,14 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 <br/>
 
 ### <u>System Context Diagram</u>
-![SystemContextDiagram](https://github.com/user-attachments/assets/678a8e03-79af-401e-a7c5-a93b7c086564)
+![SystemContextDiagram](https://github.com/user-attachments/assets/5ad641f7-f4cd-48ab-bb48-6ffc86db44bb)
 
 <br/><br/>
 
 ### <u>System Container Diagram</u>
-![SystemContainerDiagram](https://github.com/user-attachments/assets/6a63742d-d1db-44de-aa32-b1d8395f81e5)
+![SystemContainerDiagram](https://github.com/user-attachments/assets/246c2e7e-0611-4cc9-acb3-da7cf62aedf3)
 
 <br/><br/>
 
 ### <u>Class Diagram</u>
-![ClassDiagram](https://github.com/user-attachments/assets/75093286-4432-4211-b2c0-da8b1c5d8cec)
+![ClassDiagram](https://github.com/user-attachments/assets/7a136586-232d-494e-a926-932629871648)
