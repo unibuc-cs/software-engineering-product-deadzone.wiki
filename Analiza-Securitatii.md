@@ -2,7 +2,7 @@
 
 <br/> <br/>
 
-### Completarea Data Box-urilor din formularele de Create Game si Join Game
+## Completarea Data Box-urilor din formularele de Create Game si Join Game
 
 ### Riscuri:
 - Utilizatorul introduce date malitioase care pot fi rulate ulterior de cod
@@ -15,7 +15,7 @@
 
 <br/> <br/>
 
-### Trimiterea pachetelor JSON intre Clienti si Server
+## Trimiterea pachetelor JSON intre Clienti si Server
 
 ### Riscuri:
 - Un client trimite catre server pachete ce nu respecta formatul sau care contin date false despre starea clientului respectiv sau a altor clienti conectati
