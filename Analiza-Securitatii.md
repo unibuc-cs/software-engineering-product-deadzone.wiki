@@ -1,7 +1,3 @@
-# Analiza Securitatii
-
-<br/> <br/>
-
 ## Completarea Data Box-urilor din formularele de Create Game si Join Game
 
 ### Riscuri:
