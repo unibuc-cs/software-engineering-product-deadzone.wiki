@@ -7,7 +7,7 @@
 ### Solutii:
 - Inlocuirea, unde este posibil, a casutelor de text cu meniuri unde optiunile sunt clare si restranse (Dropdown Menu, implementari similare cu Radio Buttons, butoane in loc de campuri de text, etc.)
 - Restrangerea caracterelor ce pot fi tastate de utilizator intr-un camp de input (exemplu: pentru adresa/port a unei sesiuni de joc putem permite doar cifre)
-- Daca Data Box-urile contin valori implicite deja tastate, atunci acestea nu trebuie sa contina caractere pe care utilizatorul insusi nu le poate tasta
+- Daca Data Box-urile contin valori implicite deja tastate, atunci acestea nu trebuie sa contina caractere pe care utilizatorul insusi nu le poate tasta, deoarece ar putea fi folosite de acesta
 
 <br/> <br/>
 
