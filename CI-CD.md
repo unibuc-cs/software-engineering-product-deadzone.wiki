@@ -72,8 +72,10 @@ Acest proces va actualiza automat configurația proiectului.
   - Logare extinsă pentru a diagnostica probleme (log-uri detaliate, mesaje de eroare, assert-uri etc.).
   - În Visual Studio 2022, se folosește configurația **Debug** și se poate rula direct din IDE.
   - Se lucrează pe ramuri de feature separate (branch-uri), iar la final se face un Pull Request către ramura principală (main).
-  - Branch-urile curente de testare sunt Player-Spawn-Position, client-server-architecture, gamemodes, menu, multiplayer-menu.
   - Fiecare branch are un nume sugestiv și implementează un anumit feature sau un bug fix legat de modul de funcționare/logica al jocului
+  - `menu` se ocupă de desenarea interfeței UI a jocului.
+  - `client-server-architecture` se ocupă cu developarea unui sistem de conexiune între mai mulți jucători pentru a putea dezvolta mai multe moduri de joc de tip multiplyer.
+  - 
 
 - **Configurări specifice**:
   - Fișiere de tip config 
