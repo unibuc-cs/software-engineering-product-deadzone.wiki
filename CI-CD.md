@@ -75,7 +75,7 @@ Acest proces va actualiza automat configurația proiectului.
   - Fiecare branch are un nume sugestiv și implementează un anumit feature sau un bug fix legat de modul de funcționare/logica al jocului
   - `menu` se ocupă de desenarea interfeței UI a jocului.
   - `client-server-architecture` se ocupă cu developarea unui sistem de conexiune între mai mulți jucători pentru a putea dezvolta mai multe moduri de joc de tip multiplyer.
-  - 
+  - `gamemodes` se ocupă cu depanarea funcționalităților developate pe branch-ul `client-server-architecture`
 
 - **Configurări specifice**:
   - Fișiere de tip config 
