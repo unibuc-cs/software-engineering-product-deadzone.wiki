@@ -9,7 +9,7 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 ### Tehnologii folosite pentru CI/CD
 - **Sistemul de versionare (Git)**: pentru gestionarea codului sursă.  
 - **Platforma CI/CD**: GitHub Actions
-- **Scripturi de build & test**: Direct din Visual Studio 2022 (msbuild).
+- **Scripturi de build & test**: Direct din Visual Studio 2022.
 
 ---
 
