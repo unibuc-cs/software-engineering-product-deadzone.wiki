@@ -79,3 +79,13 @@ Acest proces va actualiza automat configurația proiectului.
   - Fișiere de tip config 
   - `config/game.json` se ocupă de gestionarea conexiunilor dintre entități și texturi
   - `config/input.json` se ocupă de  maparea tastelor într-un joc. Fiecare acțiune (deplasare, interacțiune, tragere, schimbarea armelor, pauză etc.) este asociată cu un cod de tastă specific.
+
+### 2. Staging
+- **Scop**: Mediu intermediar pentru testare înainte de lansarea oficială.  
+- **Caracteristici**:
+  - Cod considerat relativ stabil, dar încă în faza de validare.  
+  - Build de tip **Release**.
+  - Teste unitare.
+
+- **Config specific** (exemple):
+  - 
