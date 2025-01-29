@@ -62,7 +62,7 @@ Acest proces va actualiza automat configurația proiectului.
 
 ## Descrierea Environment-urilor
 
-În dezvoltarea unui joc, folosirea unor medii separate (dev, staging, production) ajută la izolarea diferitelor etape de lucru și la minimizarea riscurilor când apar modificări majore.
+În dezvoltarea acestui proiect, folosirea unor medii separate a ajutat la izolarea diferitelor etape de lucru și la minimizarea riscurilor când apar modificări majore.
 
 ### 1. Development (Dev)
 - **Scop**: Dezvoltare și testare locală/inițială a codului.
@@ -72,9 +72,10 @@ Acest proces va actualiza automat configurația proiectului.
   - Logare extinsă pentru a diagnostica probleme (log-uri detaliate, mesaje de eroare, assert-uri etc.).
   - În Visual Studio 2022, se folosește configurația **Debug** și se poate rula direct din IDE.
   - Se lucrează pe ramuri de feature separate (branch-uri), iar la final se face un Pull Request către ramura principală (main).
-  - Branch-urile de testare sunt Player-Spawn-Position, client-server-architecture, gamemodes, menu, multiplayer-menu.
-  - Fiecare branch are un nume sugestiv și implementează un anumit feature sau un bug fix legat de modul de funcționare al jocului
+  - Branch-urile curente de testare sunt Player-Spawn-Position, client-server-architecture, gamemodes, menu, multiplayer-menu.
+  - Fiecare branch are un nume sugestiv și implementează un anumit feature sau un bug fix legat de modul de funcționare/logica al jocului
 
 - **Configurări specifice**:
   - Fișiere de tip config 
   - `config/game.json` se ocupă de gestionarea conexiunilor dintre entități și texturi
+  - `config/input.json` se ocupă de  maparea tastelor într-un joc. Fiecare acțiune (deplasare, interacțiune, tragere, schimbarea armelor, pauză etc.) este asociată cu un cod de tastă specific.
