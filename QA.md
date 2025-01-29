@@ -29,5 +29,3 @@ Exemplu de rezultate:
 - Feedback-ul din testarea manuală este utilizat pentru a îmbunătăți scripturile automate.  
 
 ---
-
-Acest plan asigură o acoperire completă a testării și îmbină testarea automată cu cea manuală pentru a oferi un joc stabil și bine optimizat.
