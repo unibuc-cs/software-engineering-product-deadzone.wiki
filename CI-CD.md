@@ -15,47 +15,47 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 
 ### Setup  
 
-To set up the project, start by cloning the repository using the following command:  
+Pentru a configura proiectul, începe prin clonarea depozitului folosind comanda:  
 
 ```bash
 git clone --recursive https://github.com/unibuc-cs/software-engineering-product-deadzone
 ```
 
-Next, navigate to the project directory:  
+Apoi, navighează în directorul proiectului:  
 
 ```bash
 cd software-engineering-product-deadzone
 ```
 
-Once inside the directory, generate the project files by running:  
+Odată ajuns în director, generează fișierele proiectului rulând:  
 
 ```bash
 generate_project.bat
 ```
-or, if using a Unix-based system:  
+sau, dacă folosești un sistem bazat pe Unix:  
 
 ```bash
 ./generate_project.bat
 ```
 
-After generating the project, open and compile the solution file:  
+După generarea proiectului, deschide și compilează fișierul soluției:  
 
 ```bash
 DeadZone.sln
 ```
 
-### Requirements  
+### Cerințe  
 
-Ensure that **Visual Studio** is installed with the **"Desktop development with C++"** workload enabled.
+Asigură-te că **Visual Studio** este instalat cu componenta **"Desktop development with C++"** activată.
 
-### Adding New Files  
+### Adăugarea de fișiere noi  
 
-To add new files to the project, place them inside the `DeadZone` folder and then re-run the project generation script:  
+Pentru a adăuga fișiere noi în proiect, plasează-le în folderul `DeadZone` și rulează din nou scriptul de generare a proiectului:  
 
 ```bash
 generate_project.bat
 ```
 
-This will update the project configuration automatically.
+Acest proces va actualiza automat configurația proiectului.
 
 ---
