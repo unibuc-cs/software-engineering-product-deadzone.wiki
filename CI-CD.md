@@ -68,11 +68,13 @@ Acest proces va actualiza automat configurația proiectului.
 - **Scop**: Dezvoltare și testare locală/inițială a codului.
 - **Caracteristici**:
   - Codul este în stadiu incipient, cu funcționalități noi sau netestate suficient.
-  - Build de tip **Debug** (de obicei).  
+  - Build de tip **Debug**.  
   - Logare extinsă pentru a diagnostica probleme (log-uri detaliate, mesaje de eroare, assert-uri etc.).
   - În Visual Studio 2022, se folosește configurația **Debug** și se poate rula direct din IDE.
-  - Este mediul în care, cel mai probabil, se lucrează pe ramuri de feature separate (branch-uri), iar la final se face un Pull Request către ramura principală (main/develop).
+  - Se lucrează pe ramuri de feature separate (branch-uri), iar la final se face un Pull Request către ramura principală (main).
+  - Branch-urile de testare sunt Player-Spawn-Position, client-server-architecture, gamemodes, menu, multiplayer-menu.
+  - Fiecare branch are un nume sugestiv și implementează un anumit feature sau un bug fix legat de modul de funcționare al jocului
 
-- **Config specific** (exemple):
-  - Fișier de config (`config/dev_config.json`): setări pentru căi de resurse, server local (ex. IP 127.0.0.1), debug on/off.
-  - Simulare locală pentru rețea (dacă jocul are multiplayer prin ENet).
+- **Configurări specifice**:
+  - Fișiere de tip config 
+  - `config/game.json` se ocupă de gestionarea conexiunilor dintre entități și texturi
