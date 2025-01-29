@@ -89,3 +89,14 @@ Acest proces va actualiza automat configurația proiectului.
 
 - **Config specific**:
   - 
+
+
+### 3. Production
+- **Scop**: Mediu final, pentru utilizatorii/jucătorii reali.
+- **Caracteristici**:
+  - Build de tip **Release**.  
+  - Stabilitate maximă, testată în prealabil în staging.
+  - În pipeline-ul CI/CD, avem un tag care este released pe ramura main.
+
+- **Config specific** :
+  - ?
