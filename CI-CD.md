@@ -81,15 +81,30 @@ Acest proces va actualiza automat configurația proiectului.
   - `config/input.json` se ocupă de  maparea tastelor într-un joc. Fiecare acțiune (deplasare, interacțiune, tragere, schimbarea armelor, pauză etc.) este asociată cu un cod de tastă specific.
 
 ### 2. Staging
+
+
 - **Scop**: Mediu intermediar pentru testare înainte de lansarea oficială.  
 - **Caracteristici**:
+
   - Cod considerat relativ stabil, dar încă în faza de validare.  
   - Build de tip **Release**.
   - Teste unitare.
-
-- **Config specific**:
-  - 
-
+  - **Generare de hartă**:
+     - Folosim algoritmul Perlin Noise pe baza dimensiunilor hartei (width, height) pentru a genera harta într-un mod procedural. Astfel la fiecare rulare se generează o mapă nouă conţinând:
+         - celule libere
+         - pereţi 
+         - uşi 
+         - obstacole
+         - shop
+  - **Configurarea logicii modurilor de joc** 
+     - Crearea unui server si stabilirea arhitecturii modurilor de joc, în corespondenţă cu acesta.
+        - Zombie Survival
+        - Team Deathmatch
+ 
+#### Configurari specifice 
+  - `config/save.json`
+...
+     
 
 ### 3. Production
 - **Scop**: Mediu final, pentru utilizatorii/jucătorii reali.
