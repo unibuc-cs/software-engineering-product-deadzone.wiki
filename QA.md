@@ -27,5 +27,3 @@ Exemplu de rezultate:
 - Se desfășoară prin sesiuni de **debugging interactiv**, unde echipa analizează comportamentul jocului în timp real.  
 - Se identifică probleme care nu sunt acoperite de testele automate, cum ar fi erori vizuale sau de fizică.  
 - Feedback-ul din testarea manuală este utilizat pentru a îmbunătăți scripturile automate.  
-
----
