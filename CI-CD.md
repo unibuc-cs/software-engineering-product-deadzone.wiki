@@ -87,5 +87,5 @@ Acest proces va actualiza automat configurația proiectului.
   - Build de tip **Release**.
   - Teste unitare.
 
-- **Config specific** (exemple):
+- **Config specific**:
   - 
