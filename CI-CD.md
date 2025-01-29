@@ -11,14 +11,53 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 - **Platforma CI/CD**: GitHub Actions
 - **Scripturi de build & test**: Direct din Visual Studio 2022 (msbuild).
 
-### Pași principali în pipeline
-1. **Checkout**: se clonează repository-ul.
-2. **Setare mediu de build**: instalarea bibliotecilor necesare (freetype, enet, glad, glfw) sau folosirea unui container/VM pregătit cu aceste dependențe.
-3. **Compilare**: generarea build-ului (Debug/Release) pe baza setărilor dorite.
-4. **Rulare teste**: executarea testelor unitare (din proiectul Unit-Tests) și raportarea rezultatelor.
-5. **Generare artefact**: pachetul final (executabilul DeadZone + resursele aferente) se salvează ca artefact (pentru testări ulterioare sau distribuție).
-6. **Deploy** (opțional, dacă e configurat CD):  
-   - **Staging**: se publică build-ul într-un mediu de test (pe un server de test, folder partajat etc.).  
-   - **Production**: dacă totul este validat, se poate publica oficial (release) către utilizatori/jucători.  
+Here’s a well-formatted and structured paragraph for your CI/CD documentation:  
+
+---
+
+### Setup  
+
+To set up the project, start by cloning the repository using the following command:  
+
+```bash
+git clone --recursive https://github.com/unibuc-cs/software-engineering-product-deadzone
+```
+
+Next, navigate to the project directory:  
+
+```bash
+cd software-engineering-product-deadzone
+```
+
+Once inside the directory, generate the project files by running:  
+
+```bash
+generate_project.bat
+```
+or, if using a Unix-based system:  
+
+```bash
+./generate_project.bat
+```
+
+After generating the project, open and compile the solution file:  
+
+```bash
+DeadZone.sln
+```
+
+### Requirements  
+
+Ensure that **Visual Studio** is installed with the **"Desktop development with C++"** workload enabled.
+
+### Adding New Files  
+
+To add new files to the project, place them inside the `DeadZone` folder and then re-run the project generation script:  
+
+```bash
+generate_project.bat
+```
+
+This will update the project configuration automatically.
 
 ---
