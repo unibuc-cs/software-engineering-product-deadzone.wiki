@@ -11,8 +11,6 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 - **Platforma CI/CD**: GitHub Actions
 - **Scripturi de build & test**: Direct din Visual Studio 2022 (msbuild).
 
-Here’s a well-formatted and structured paragraph for your CI/CD documentation:  
-
 ---
 
 ### Setup  
