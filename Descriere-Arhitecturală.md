@@ -19,6 +19,13 @@ Idei propuse in livrabilul intermediar care nu s-au concretizat in dezvoltarea p
 Proiectul a atins majoritatea componentelor propuse in cadrul livrabilului intermediar.
 
 
+# Descriere Arhitecturala
+
+Aplicatia a avut ca scop dezvoltarea unui joc multiplayer. Astfel am gandit structura ca fiind formata dintr-un Client si un Server.
+
+Server
+Serverul este componenta centrala care administreaza toate conexiunile jucatorilor, sincronizeaza starea jocului si gestioneaza evenimentele din joc. Acesta functioneaza pe un protocol modificat folosit in special de biblioteca ENet, care se bazeaza pe o combinatie intre TCP si UDP.
+
 ## Diagrame
 
 <br/>
