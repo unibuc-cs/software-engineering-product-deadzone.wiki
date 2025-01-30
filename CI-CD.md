@@ -14,6 +14,51 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 
 ---
 
+### Etape
+Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un proiectul nostru dezvoltat pentru Windows. Workflow-ul gestioneaza procesul de build, testare și publicare a versiunilor. Principalele etape sunt:
+1. Configurarea jobului
+- Rulează pe Windows (windows-latest)
+- Utilizează o matrice pentru a compila atât în Debug, cât și în Release pentru platforma x64
+
+2. Obținerea codului sursă
+- Clonează repository-ul împreună cu toate submodulele.
+
+3. Setarea mediului de build
+- Adaugă MSBuild și VSTest în PATH
+- Instalează 7zip pentru manipularea arhivelor
+
+4. Generarea fișierelor de proiect
+- Rulează `generate_project.bat` pentru configurarea inițială
+
+5. Compilarea codului
+- Compileaza soluția folosind MSBuild, la care avem parametrii din matricea pentru Configuration și Platform
+
+6. Instalarea și configurarea Mesa (OpenGL software renderer)
+- Descarcă Mesa și extrage fișierele necesare pentru a putea simula aplicatiile care necesita un GPU pe procesor
+- Windows GitHub-Hosted Runners sunt masini care nu au placi video dedicate
+- Creează symlinks pentru librăriile OpenGL
+
+7. Rularea Unit-Tests
+- Rulează `VSTest.console.exe` pentru a executa testele unitare
+- Generează un raport `.trx` pentru fiecare configurație
+
+8. Publicarea rezultatelor testelor
+- Utilizează `EnricoMi/publish-unit-test-result-action` pentru a încărca rezultatele testelor pe GitHub
+
+9. Pregătirea artifactelor pentru release (doar pentru tag-urile Release)
+- Copiază fișierele `.exe` și `.dll` într-un folder destinat release-ului
+- Copiază resursele necesare (resources, shaders, maps, config)
+
+10. Gestionarea versiunilor
+- Extrage numele tag-ului din GitHub
+- Adaugă numele tag-ului la folderul rezultat
+
+11. Arhivarea și publicarea release-ului
+- Creează o arhiva `.zip` cu tot continutul
+- Încarcă arhiva pe GitHub Releases folosind `softprops/action-gh-release`
+
+---
+
 ### Setup  
 
 Pentru a configura proiectul, începem prin clonarea repository-ului folosind comanda:  
