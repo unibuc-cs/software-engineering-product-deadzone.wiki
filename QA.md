@@ -12,6 +12,7 @@ Scopul testării este de a verifica funcționalitatea fiecărei componente a joc
 ## **2. Procesul Testării**  
 Testarea este aplicată în mai multe etape ale ciclului de viață al dezvoltării software (SDLC):  
 - **După fiecare commit** – Testele automate rulează pentru a verifica dacă noile modificări nu introduc erori.  
+- **La fiecare pull request** – Testele automate rulează pentru a verifica dacă noile modificări nu introduc erori înainte de a fi integrate în codul principal.  
 - **Înainte de o versiune majoră** – Se realizează o sesiune de testare manuală pentru a depista bug-uri care pot scăpa testelor automate.  
 
 ## **3. Metodele Testării**  
