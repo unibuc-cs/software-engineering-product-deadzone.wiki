@@ -1,3 +1,9 @@
+## Sinteza Produsului Arhitectural
+
+
+
+
+
 ## Diagrame
 
 <br/>
