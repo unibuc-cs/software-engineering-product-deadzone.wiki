@@ -117,4 +117,4 @@ Acest proces va actualiza automat configurația proiectului.
   - În pipeline-ul CI/CD, avem un tag care este released pe ramura main.
 
 - **Config specific** :
-  - La sectiunea de **Releases** este adaugat produsul final, impreuna cu toate dependențele, in varianta cea mai optimizata. Utilizatorul trebuie doar sa descarce fisierul **windows-x64-v0.3.zip**, unde este prezent executabilul jocului.
+  - La sectiunea de **Releases** este adaugat produsul final, impreuna cu toate dependențele, in varianta cea mai optimizata. Utilizatorul trebuie doar sa descarce arhiva **windows-x64-vX.X.X.zip**, unde este prezent executabilul jocului.
