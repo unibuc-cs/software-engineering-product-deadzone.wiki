@@ -1,6 +1,7 @@
 Welcome to the software-engineering-product-deadzone wiki!
 
 # Cuprins
+- [Video Demo](TODO)
 - [Documentatie](https://github.com/unibuc-cs/software-engineering-product-deadzone/wiki/Documentatie)
 - [Descriere Arhitecturală](https://github.com/unibuc-cs/software-engineering-product-deadzone/wiki/Descriere-Arhitectural%C4%83)
 - [QA](https://github.com/unibuc-cs/software-engineering-product-deadzone/wiki/QA)
