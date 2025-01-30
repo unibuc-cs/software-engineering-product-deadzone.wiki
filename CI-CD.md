@@ -112,5 +112,5 @@ Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un pro
   - Stabilitate maximă, testată în prealabil în staging.
   - În pipeline-ul CI/CD, avem un tag care este released pe ramura main.
 
-- **Config specific** :
+- **Config specific**:
   - La sectiunea de **Releases** este adaugat produsul final, impreuna cu toate dependențele, in varianta cea mai optimizata. Utilizatorul trebuie doar sa descarce arhiva **windows-x64-vX.X.X.zip**, unde este prezent executabilul jocului.
