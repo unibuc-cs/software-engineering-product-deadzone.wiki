@@ -55,6 +55,12 @@ Proiectul s-a concentrat pe imbunatatirea:
 ### <u>System Context Diagram</u>
 ![SystemContextDiagram](https://github.com/user-attachments/assets/5ad641f7-f4cd-48ab-bb48-6ffc86db44bb)
 
+Imaginea prezinta **diagrama contextuala** ce descrie relatia dintre jucator, jocul video (DeadZone) si un serviciu VPN (LogMeIn Hamachi).  
+
+- **Player (Jucatorul):** Reprezinta persoana care descarca si joaca jocul. Jucatorul trimite comenzi folosind tastatura si mouse-ul si primeste raspunsuri vizuale si audio din joc.  
+- **DeadZone (Jocul):** Este un joc video 2D care permite jucatorilor sa participe in diferite moduri de joc. Jocul este punctul central unde toate interactiunile jucatorului au loc.  
+- **LogMeIn Hamachi (VPN):** Este un serviciu folosit pentru a extinde jocul multiplayer in afara unei retele locale (LAN). Daca jucatorii se afla in locatii diferite, VPN-ul ajuta la conectarea acestora prin internet.  
+
 <br/><br/>
 
 ### <u>System Container Diagram</u>
