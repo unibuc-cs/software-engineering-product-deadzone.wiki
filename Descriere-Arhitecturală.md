@@ -66,6 +66,34 @@ Imaginea prezinta **diagrama contextuala** ce descrie relatia dintre jucator, jo
 ### <u>System Container Diagram</u>
 ![SystemContainerDiagram](https://github.com/user-attachments/assets/246c2e7e-0611-4cc9-acb3-da7cf62aedf3)
 
+Aceasta diagrama prezinta cum interactioneaza diferiti jucatori (Player 1, Player 2 si Player 3) cu jocul DeadZone si modul in care serverul si VPN-ul (LogMeIn Hamachi) sunt implicate in proces.  
+
+### **Elemente si Relatii**  
+1. **Jucatorii (Player 1, Player 2, Player 3):**  
+   - Sunt persoanele care ruleaza jocul. 
+   - Se folosesc de tastatura si mouse pentru a controla jocul si primesc raspunsuri vizuale si audio din partea jocului.  
+
+2. **Clientul:**  
+   - Clientul trimite actiunile jucatorului catre server si primeste actualizari despre starea jocului.  
+
+3. **Serverul:**  
+   - Este componenta care administreaza logica jocului si coordoneaza interactiunile intre mai multi jucatori.  
+   - Serverul primeste informatii de la fiecare client, actualizeaza starea jocului si trimite datele inapoi catre clienti pentru sincronizare.  
+   - Functioneaza fie in aceeasi retea locala (LAN), fie prin VPN pentru jucatori aflati in locatii diferite.  
+
+4. **LogMeIn Hamachi:**  
+   - Este folosit atunci cand jucatorii nu se afla in aceeasi retea locala (LAN).  
+   - VPN-ul ajuta la conectarea jucatorilor prin internet, permitand serverului sa comunice cu clientii care nu sunt in aceeasi locatie fizica.  
+
+### **Fluxul de Date**  
+- **In cazul unui LAN:**  
+  - Clientul trimite actiuni catre server (de exemplu, miscarea personajului sau tragerea cu arma).  
+  - Serverul proceseaza aceste actiuni si trimite actualizari despre starea jocului (de exemplu, pozitia altor jucatori).  
+
+- **In cazul unei conexiuni prin VPN:**  
+  - Clientul comunica cu serverul prin intermediul LogMeIn Hamachi.  
+  - VPN-ul asigura ca informatiile trimise si primite sunt transmise corect intre jucatorii din locatii diferite.   
+
 <br/><br/>
 
 ### <u>Class Diagram</u>
