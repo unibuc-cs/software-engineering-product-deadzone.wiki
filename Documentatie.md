@@ -6,6 +6,12 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 
 <br/> <br/>
 
+## Link-uri Demo
+### [Demo Metode de Dezvoltare Software](https://www.youtube.com/watch?v=Z8xyivNPW1I)
+### [Demo Inginerie Software]()
+
+<br/> <br/>
+
 ## Requirements
 ### Developer Requirements
 
