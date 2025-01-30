@@ -1,4 +1,4 @@
-## CI/CD
+# CI/CD
 
 ### Scop
 Scopul implementării unui pipeline de Continuous Integration (CI) și Continuous Deployment/Delivery (CD) este de a asigura:
