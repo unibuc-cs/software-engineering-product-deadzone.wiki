@@ -3,10 +3,11 @@
 ## **1. Obiectivele Testării**  
 Scopul testării este de a verifica funcționalitatea fiecărei componente a jocului, identificând posibile erori și optimizări necesare. Artefactele testate includ:  
 - **Inițializarea motorului grafic și a dependințelor**
-- **Fișiere de configurare și resurse** (input.json, game.json)  
-- **Elemente vizuale și animații** (personaje, arme, efecte)  
-- **Sistemul de sunet** (efecte audio, muzică)  
-- **Mecanici de joc** (interacțiuni, mișcare, stări ale jucătorului și inamicilor)  
+- **Fișiere de configurare și resurse**: `input.json`, `game.json`, `save.json`
+- **Elemente vizuale**: texturi, animatii, arme, efecte
+- **Sistemul de sunet**: efecte audio, muzică  
+- **Mecanici de joc**: interacțiuni, mișcare, stări ale jucătorului și inamicilor, shop
+- **Sistemul de multiplayer**  
 
 ## **2. Procesul Testării**  
 Testarea este aplicată în mai multe etape ale ciclului de viață al dezvoltării software (SDLC):  
