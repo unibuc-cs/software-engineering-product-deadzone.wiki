@@ -6,9 +6,9 @@ Realizari fata de livrabilul intermediar:
 - Multiplayer functional – jucatorii se pot conecta si juca impreuna intr-o sesiune multiplayer.
 - Doua moduri de joc implementate – atat Team Deathmatch, cat si Zombie Survival, fiind complet functionale.
 - Generare procedurala a hartii – fiecare sesiune poate avea o configuratie diferita a mediului de joc.
-- Server implementat – Permite gestionarea conexiunilor si coordonarea jucatorilor intr-o retea LAN sau extinsa prin VPN (Hamachi).
+- Server implementat – Permite gestionarea conexiunilor si coordonarea jucatorilor intr-o retea LAN sau extinsa prin VPN (LogMeIn Hamachi).
 - Personalizare completa a jocului – jocul este modular, elementele de skin-uri, harti sunt usor de modificat de utilizatorii finali fara cunostinte tehnice.
-- Suport nativ pentru multiplayer extins – conectarea prin VPN (Hamachi) este posibila, dar nu exista un sistem integrat pentru joc online fara solutii externe, cu exceptia LAN-ului.
+- Suport nativ pentru multiplayer extins – conectarea prin VPN (LogMeIn Hamachi) este posibila, dar nu exista un sistem integrat pentru joc online fara solutii externe, cu exceptia LAN-ului.
 
 Idei propuse in livrabilul intermediar care nu s-au concretizat in dezvoltarea proiectului:
 - Post-Processing Effects
