@@ -18,6 +18,17 @@ Idei propuse in livrabilul intermediar care nu s-au concretizat in dezvoltarea p
 
 Proiectul a atins majoritatea componentelor propuse in cadrul livrabilului intermediar.
 
+## Cerinte Non-Functionale
+
+</br>
+
+Proiectul s-a concentrat pe imbunatatirea:
+- Responsiveness - importanta pentru comunicare eficienta intre Client si Server si pentru sincronizarea informatiilor intre clienti.
+- Availability - Serverul trebuie sa aiba rezistenta la un volum ridicat de request-uri intr-un timp scurt (numar mare de jucatori, multe evenimente intr-un timp scurt, etc.)
+- Usability - Clientul trebuie sa poate sa se conecteze fara probleme la Server in orice moment de timp. Serverul trebuie sa poata gestiona conectarea si deconectarea repetata a unui numar mare de utilizatori.
+- Security - verificarea continutului campurilor dintr-un formular, verificarea informatiilor ce ajung de la Client la Server
+
+</br>
 
 # Descriere Arhitecturala
 
