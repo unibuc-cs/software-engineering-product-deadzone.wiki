@@ -1,7 +1,16 @@
-## Sinteza Produsului Arhitectural
+## Sinteza Produsului Arhitectural si Comparatie cu livrabilul intermediar
 
+Proiectul final este un joc 2D top-down shooter, axat pe multiplayer si conceput pentru o experienta dinamica si personalizabila. Jocul include doua moduri de joc: Zombie Survival si Team Deathmatch, oferind atat o componenta colaborativa, cat si una competitiva.
 
+Realizari fata de livrabilul intermediar:
+- Multiplayer functional – jucatorii se pot conecta si juca impreuna intr-o sesiune multiplayer.
+- Doua moduri de joc implementate – atat Team Deathmatch, cat si Zombie Survival, fiind complet functionale.
+- Generare procedurala a hartii – fiecare runda poate avea o configuratie diferita a mediului de joc.
+- Server implementat – Permite gestionarea conexiunilor si coordonarea jucatorilor intr-o retea LAN sau extinsa prin VPN (Hamachi).
+- Personalizare completa a jocului – jocul este modular, elementele de skin-uri, harti sunt usor de modificat de utilizatorii finali fara cunostinte tehnice.
+- Suport nativ pentru multiplayer extins – conectarea prin VPN (Hamachi) este posibila, dar nu exista un sistem integrat pentru joc online fara solutii externe, cu exceptia LAN-ului.
 
+Proiectul a atins majoritatea componentelor propuse in cadrul livrabilului intermediar.
 
 
 ## Diagrame
