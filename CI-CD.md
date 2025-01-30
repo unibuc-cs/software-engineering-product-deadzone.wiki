@@ -102,7 +102,6 @@ Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un pro
  
 #### Configurari specifice 
   - `config/save.json`
-...
      
 
 ### 3. Production
