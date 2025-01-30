@@ -59,53 +59,6 @@ Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un pro
 
 ---
 
-### Setup  
-
-Pentru a configura proiectul, începem prin clonarea repository-ului folosind comanda:  
-
-```bash
-git clone --recursive https://github.com/unibuc-cs/software-engineering-product-deadzone
-```
-
-Apoi, navigăm în directorul proiectului:  
-
-```bash
-cd software-engineering-product-deadzone
-```
-
-Odată ajunși în director, generăm fișierele proiectului rulând:  
-
-```bash
-generate_project.bat
-```
-sau, ne aflăm pe un sistem Unix:  
-
-```bash
-./generate_project.bat
-```
-
-După generarea proiectului, deschidem și compilăm fișierul soluției:  
-
-```bash
-DeadZone.sln
-```
-
-### Cerințe adiționale
-
-**Visual Studio** este instalat cu componenta **"Desktop development with C++"** activată.
-
-### Adăugarea de fișiere noi  
-
-Pentru a adăuga fișiere noi în proiect, plasează-le în folderul `DeadZone` și se rulează din nou scriptul de generare a proiectului:  
-
-```bash
-generate_project.bat
-```
-
-Acest proces va actualiza automat configurația proiectului.
-
----
-
 ## Descrierea Environment-urilor
 
 În dezvoltarea acestui proiect, folosirea unor medii separate a ajutat la izolarea diferitelor etape de lucru și la minimizarea riscurilor când apar modificări majore.
