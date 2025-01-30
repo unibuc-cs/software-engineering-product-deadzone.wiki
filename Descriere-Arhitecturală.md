@@ -20,7 +20,7 @@ Proiectul a atins majoritatea componentelor propuse in cadrul livrabilului inter
 
 ## Cerinte Non-Functionale
 
-</br>
+<br/>
 
 Proiectul s-a concentrat pe imbunatatirea:
 - Responsiveness - importanta pentru comunicare eficienta intre Client si Server si pentru sincronizarea informatiilor intre clienti.
@@ -28,25 +28,25 @@ Proiectul s-a concentrat pe imbunatatirea:
 - Usability - Clientul trebuie sa poate sa se conecteze fara probleme la Server in orice moment de timp. Serverul trebuie sa poata gestiona conectarea si deconectarea repetata a unui numar mare de utilizatori la sesiunile de joc valabile.
 - Security - verificarea continutului campurilor dintr-un formular, verificarea informatiilor ce ajung de la Client la Server
 
-</br>
+<br/>
 
 # Descriere Arhitecturala
 
 &emsp; Aplicatia a avut ca scop dezvoltarea unui joc multiplayer. Astfel am gandit structura ca fiind formata dintr-un Client si un Server.
 
-</br>
+<br/>
 
 &emsp; Serverul este componenta centrala care administreaza toate conexiunile jucatorilor, sincronizeaza starea jocului si gestioneaza evenimentele din joc. Acesta functioneaza pe un protocol modificat folosit in special de biblioteca ENet, care se bazeaza pe o combinatie intre TCP si UDP.
 
-</br>
+<br/>
 
 &emsp; Jocul poate fi rulat atat in Singleplayer, cat si in Multiplayer. Singleplayer-ul este simulat prin ideea ca avem un singur Client conectat la Server (comunicare unu-la-unu).
 
-</br>
+<br/>
 
 &emsp; Atat in Singleplayer, cat si in Multiplayer, Clientul care initiaza sesiunea de joc va instantia un Server pe masina sa locala, urmand ca ceilalti Clienti sa se conecteze la acesta. Astfel, ceilalti Clienti se pot conecta la Server, fie prin apartenenta lor la acelasi LAN cu cel ce a creat sesiunea, cat si prin simularea unui LAN Virtual folosind LogMeIn Hamachi. Aceasta comunicare este ilustrata in diagramele de mai jos.
 
-</br>
+<br/>
 
 ## Diagrame
 
@@ -98,4 +98,8 @@ Aceasta diagrama prezinta cum interactioneaza diferiti jucatori (Player 1, Playe
 
 ### <u>Class Diagram</u>
 ![ClassDiagram](https://github.com/user-attachments/assets/7a136586-232d-494e-a926-932629871648)
+
+Diagrama arata un sistem bine structurat, in care clasele sunt organizate in functie de functionalitati specifice. Aceasta abordare modulara permite dezvoltarea si extinderea usoara a jocului.
+
+<br/>
 
