@@ -1,4 +1,4 @@
-## Diagrams
+## Diagrame
 
 <br/>
 
