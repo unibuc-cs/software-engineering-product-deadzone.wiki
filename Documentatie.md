@@ -8,7 +8,7 @@ Jocul este conceput astfel incat sa fie usor de personalizat de catre oricine. H
 
 ## Link-uri Demo
 ### [Demo Metode de Dezvoltare Software](https://www.youtube.com/watch?v=Z8xyivNPW1I)
-### [Demo Inginerie Software]()
+### [Demo Inginerie Software](https://www.youtube.com/watch?v=mby02kktbOI)
 
 <br/> <br/>
 
