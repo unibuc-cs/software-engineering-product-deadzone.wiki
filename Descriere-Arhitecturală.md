@@ -1,4 +1,4 @@
-## Sinteza Produsului Arhitectural si Comparatie cu livrabilul intermediar
+## Sinteza Produsului Arhitectural si Comparatie cu Livrabilul Intermediar
 
 Proiectul final este un joc 2D top-down shooter, axat pe multiplayer si conceput pentru o experienta dinamica si personalizabila. Jocul include doua moduri de joc: Zombie Survival si Team Deathmatch, oferind atat o componenta colaborativa, cat si una competitiva.
 
