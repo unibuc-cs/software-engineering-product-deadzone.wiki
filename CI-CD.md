@@ -15,7 +15,7 @@ Scopul implementării unui pipeline de Continuous Integration (CI) și Continuou
 ---
 
 ### Etape
-Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un proiectul nostru dezvoltat pentru Windows. Workflow-ul gestioneaza procesul de build, testare și publicare a versiunilor. Principalele etape sunt:
+Avem un workflow GitHub Actions care rulează un pipeline de CI/CD pentru un proiectul nostru dezvoltat exclusiv pentru Windows. Workflow-ul gestioneaza procesul de build, testare și publicare a versiunilor. Principalele etape sunt:
 1. Configurarea jobului
 - Rulează pe Windows (windows-latest)
 - Utilizează o matrice pentru a compila atât în Debug, cât și în Release pentru platforma x64
