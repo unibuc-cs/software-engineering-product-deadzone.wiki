@@ -10,6 +10,12 @@ Realizari fata de livrabilul intermediar:
 - Personalizare completa a jocului – jocul este modular, elementele de skin-uri, harti sunt usor de modificat de utilizatorii finali fara cunostinte tehnice.
 - Suport nativ pentru multiplayer extins – conectarea prin VPN (Hamachi) este posibila, dar nu exista un sistem integrat pentru joc online fara solutii externe, cu exceptia LAN-ului.
 
+Idei propuse in livrabilul intermediar care nu s-au concretizat in dezvoltarea proiectului:
+- Post-Processing Effects
+- Custom Input
+- Weapon Upgrade
+- Tutorial
+
 Proiectul a atins majoritatea componentelor propuse in cadrul livrabilului intermediar.
 
 
